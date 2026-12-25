@@ -3,7 +3,7 @@
 I built this practice project to see how AI can help a dewatering company with its day-to-day marketing. It runs in one ChatGPT project and checks drafts against UAE rules.
 
 ## Sample poster
-![Demo dewatering poster](poster-result.png)
+![Demo dewatering poster](poster-result.png) https://github.com/Hemavarshini-bot/UAE-DEWATERING-MULTI-TASKING-DIGITAL-MARKETING-AGENT/issues/1#issue-7272932894
 
 My first test used a photo from another company's website. Later versions had water in the excavation and wellpoints in the wrong place, so I kept correcting it.
 
